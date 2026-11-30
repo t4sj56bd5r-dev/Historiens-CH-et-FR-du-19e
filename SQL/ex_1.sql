@@ -90,4 +90,14 @@ SELECT * FROM Institution WHERE Type = 'Université' OR date_of_creation >= 1880
 SELECT * FROM Institution WHERE Type IN ('Université', 'Fondation');
 SELECT * FROM Institution WHERE Type NOT IN ('Université', 'Fondation');
 
-#prochaine leçon du tuto FR : https://www.sql-easy.com/fr/lessons/11-limit/
+SELECT * FROM Person ORDER BY birth_year DESC LIMIT 3;
+
+SELECT COUNT(*) FROM Institution;
+
+SELECT COUNT(*) FROM Institution WHERE Type = 'Université';
+
+SELECT MAX(birth_year), nationality FROM Person GROUP BY nationality;
+
+
+
+#prochaine leçon n°18 du tuto FR : https://www.sql-easy.com/fr/lessons/18-nested/
